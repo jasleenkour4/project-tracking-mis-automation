@@ -1,0 +1,4 @@
+line_code,line_name,voltage_kv,length_km,utility_code,contractor_name,overall_actual_pct,overall_planned_pct,overall_variance_pct,pending_approvals,approvals_over_limit,open_issues,issues_over_limit,hindrance_days_30d
+L1,220kV OPTCL Line Diversion,220,9.2,OPTCL,Alpha Linecon Pvt Ltd,0.8878,0.9118,-0.0239,2,2,2,2,2
+L3,400kV OGPTL Line Diversion,400,8.7,OGPTL,Gamma Transtech Pvt Ltd,0.8838,0.9118,-0.0279,3,3,6,4,3
+L2,400kV PGCIL Line Diversion,400,12.1,PGCIL,Beta Powerinfra Ltd,0.504,0.9118,-0.4078,6,6,5,3,2

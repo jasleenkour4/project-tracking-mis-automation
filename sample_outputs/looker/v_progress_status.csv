@@ -1,0 +1,10 @@
+line_code,line_name,utility_code,contractor_name,activity_code,activity_name,unit,sequence_no,scope_qty,planned_start,planned_finish,weightage,cum_done,last_7d_qty,last_reported_on,actual_pct,planned_pct,variance_pct,balance_qty,progress_status
+L1,220kV OPTCL Line Diversion,OPTCL,Alpha Linecon Pvt Ltd,FDN,Tower Foundation,Nos,1,30.0,2026-08-23,2026-11-11,0.4,30.0,0.0,2026-10-24,1.0,1.0,0.0,0.0,Completed
+L1,220kV OPTCL Line Diversion,OPTCL,Alpha Linecon Pvt Ltd,ERC,Tower Erection,Nos,2,30.0,2026-09-17,2026-12-06,0.3,24.0,1.0,2026-12-16,0.8,1.0,-0.2,6.0,Behind Plan
+L1,220kV OPTCL Line Diversion,OPTCL,Alpha Linecon Pvt Ltd,STR,Stringing,Km,3,9.2,2026-10-22,2027-01-15,0.3,7.6,1.0,2026-12-18,0.8260869565217391,0.7058823529411765,0.1202,1.6,On Track
+L2,400kV PGCIL Line Diversion,PGCIL,Beta Powerinfra Ltd,FDN,Tower Foundation,Nos,1,34.0,2026-08-23,2026-11-11,0.4,27.0,3.0,2026-12-17,0.7941176470588235,1.0,-0.2059,7.0,Behind Plan
+L2,400kV PGCIL Line Diversion,PGCIL,Beta Powerinfra Ltd,ERC,Tower Erection,Nos,2,34.0,2026-09-17,2026-12-06,0.3,11.0,0.0,2026-12-05,0.3235294117647059,1.0,-0.6765,23.0,Behind Plan
+L2,400kV PGCIL Line Diversion,PGCIL,Beta Powerinfra Ltd,STR,Stringing,Km,3,12.1,2026-10-22,2027-01-15,0.3,3.6,0.0,2026-12-05,0.2975206611570248,0.7058823529411765,-0.4084,8.5,Behind Plan
+L3,400kV OGPTL Line Diversion,OGPTL,Gamma Transtech Pvt Ltd,FDN,Tower Foundation,Nos,1,26.0,2026-08-23,2026-11-11,0.4,26.0,0.0,2026-11-07,1.0,1.0,0.0,0.0,Completed
+L3,400kV OGPTL Line Diversion,OGPTL,Gamma Transtech Pvt Ltd,ERC,Tower Erection,Nos,2,26.0,2026-09-17,2026-12-06,0.3,24.0,2.0,2026-12-17,0.9230769230769231,1.0,-0.0769,2.0,On Track
+L3,400kV OGPTL Line Diversion,OGPTL,Gamma Transtech Pvt Ltd,STR,Stringing,Km,3,8.7,2026-10-22,2027-01-15,0.3,6.0,0.4,2026-12-17,0.6896551724137931,0.7058823529411765,-0.0162,2.7,On Track

@@ -1,0 +1,21 @@
+item_type,item_id,line_code,line_name,item,status,owner,since,age_days,ageing_bucket,impact
+Approval,APR-001,L1,220kV OPTCL Line Diversion,Tree cutting permission (DFO),Under Review,R. Sahu,2026-10-30,52,30+ days,
+Approval,APR-003,L1,220kV OPTCL Line Diversion,Railway crossing approval (East Coast Railway),Under Review,S. Das,2026-12-13,8,8-15 days,
+Approval,APR-007,L2,400kV PGCIL Line Diversion,Tree cutting permission (DFO),Query Raised,R. Sahu,2026-11-07,44,30+ days,
+Approval,APR-009,L2,400kV PGCIL Line Diversion,Tower design & BOQ approval (PGCIL),Under Review,R. Sahu,2026-11-24,27,16-30 days,
+Approval,APR-010,L2,400kV PGCIL Line Diversion,Shutdown approval for crossing (PGCIL),Query Raised,S. Das,2026-12-11,10,8-15 days,
+Approval,APR-011,L2,400kV PGCIL Line Diversion,Railway crossing approval (East Coast Railway),Query Raised,P. Mishra,2026-10-24,58,30+ days,
+Approval,APR-012,L2,400kV PGCIL Line Diversion,NH crossing approval (NHAI),Pending,R. Sahu,2026-10-31,51,30+ days,
+Approval,APR-013,L2,400kV PGCIL Line Diversion,ROW compensation approval (District Collector),Under Review,R. Sahu,2026-09-12,100,30+ days,
+Approval,APR-015,L3,400kV OGPTL Line Diversion,Tree cutting permission (DFO),Pending,S. Das,2026-09-30,82,30+ days,
+Approval,APR-018,L3,400kV OGPTL Line Diversion,Shutdown approval for crossing (OGPTL),Under Review,R. Sahu,2026-10-20,62,30+ days,
+Approval,APR-020,L3,400kV OGPTL Line Diversion,NH crossing approval (NHAI),Pending,R. Sahu,2026-10-13,69,30+ days,
+Issue,ISS-003,L1,220kV OPTCL Line Diversion,ROW: Crop compensation dispute near AP-5,In Progress,Site Engg,2026-10-06,76,30+ days,Low
+Issue,ISS-006,L1,220kV OPTCL Line Diversion,ROW: Crop compensation dispute near AP-29,Open,Contractor,2026-11-12,39,30+ days,High
+Issue,ISS-016,L2,400kV PGCIL Line Diversion,Safety: Work-at-height permit lapsed,Open,Liaison,2026-10-15,67,30+ days,Medium
+Issue,ISS-019,L2,400kV PGCIL Line Diversion,Material: Tower stubs short-supplied for AP-2,Open,Liaison,2026-09-17,95,30+ days,Low
+Issue,ISS-020,L2,400kV PGCIL Line Diversion,Safety: Earthing kit shortage at site,In Progress,Contractor,2026-11-27,24,16-30 days,High
+Issue,ISS-023,L3,400kV OGPTL Line Diversion,Shutdown: Shutdown not granted for crossing span 16,In Progress,Projects HO,2026-10-29,53,30+ days,Low
+Issue,ISS-024,L3,400kV OGPTL Line Diversion,Payment: Compensation cheque not released,In Progress,Contractor,2026-11-15,36,30+ days,Low
+Issue,ISS-029,L3,400kV OGPTL Line Diversion,Design: Soil investigation mismatch at AP-11,Open,Liaison,2026-10-24,58,30+ days,Medium
+Issue,ISS-032,L3,400kV OGPTL Line Diversion,Safety: Work-at-height permit lapsed,Open,Contractor,2026-11-09,42,30+ days,Medium

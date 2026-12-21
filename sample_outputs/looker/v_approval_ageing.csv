@@ -1,0 +1,12 @@
+approval_id,line_code,line_name,approval_type,authority,submitted_on,status,responsible,remarks,age_days,ageing_bucket,is_alert
+APR-001,L1,220kV OPTCL Line Diversion,Tree cutting permission,DFO,2026-10-30,Under Review,R. Sahu,Reply to query sent,52,30+ days,True
+APR-003,L1,220kV OPTCL Line Diversion,Railway crossing approval,East Coast Railway,2026-12-13,Under Review,S. Das,Reply to query sent,8,8-15 days,True
+APR-007,L2,400kV PGCIL Line Diversion,Tree cutting permission,DFO,2026-11-07,Query Raised,R. Sahu,Awaiting site visit,44,30+ days,True
+APR-009,L2,400kV PGCIL Line Diversion,Tower design & BOQ approval,PGCIL,2026-11-24,Under Review,R. Sahu,,27,16-30 days,True
+APR-010,L2,400kV PGCIL Line Diversion,Shutdown approval for crossing,PGCIL,2026-12-11,Query Raised,S. Das,,10,8-15 days,True
+APR-011,L2,400kV PGCIL Line Diversion,Railway crossing approval,East Coast Railway,2026-10-24,Query Raised,P. Mishra,,58,30+ days,True
+APR-012,L2,400kV PGCIL Line Diversion,NH crossing approval,NHAI,2026-10-31,Pending,R. Sahu,,51,30+ days,True
+APR-013,L2,400kV PGCIL Line Diversion,ROW compensation approval,District Collector,2026-09-12,Under Review,R. Sahu,Awaiting site visit,100,30+ days,True
+APR-015,L3,400kV OGPTL Line Diversion,Tree cutting permission,DFO,2026-09-30,Pending,S. Das,,82,30+ days,True
+APR-018,L3,400kV OGPTL Line Diversion,Shutdown approval for crossing,OGPTL,2026-10-20,Under Review,R. Sahu,,62,30+ days,True
+APR-020,L3,400kV OGPTL Line Diversion,NH crossing approval,NHAI,2026-10-13,Pending,R. Sahu,Awaiting site visit,69,30+ days,True
